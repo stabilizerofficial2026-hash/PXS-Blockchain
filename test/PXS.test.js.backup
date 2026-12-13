@@ -1,0 +1,100 @@
+const assert = require("node:assert/strict");
+const fs = require("fs");
+const ganache = require("ganache");
+
+const {
+  BrowserProvider,
+  ContractFactory,
+  parseUnits
+} = require("ethers");
+
+async function main() {
+  const abi = JSON.parse(
+    fs.readFileSync("artifacts/contracts_PXS_sol_PXS.abi", "utf8")
+  );
+
+  const bytecode = "0x" +
+    fs.readFileSync("artifacts/contracts_PXS_sol_PXS.bin", "utf8").trim();
+
+  const server = ganache.provider({
+    logging: { quiet: true },
+    chain: {
+      hardfork: "merge"
+    },
+    wallet: {
+      totalAccounts: 3
+    }
+  });
+
+  try {
+    const provider = new BrowserProvider(server);
+    const deployer = await provider.getSigner(0);
+    const receiver = await provider.getSigner(1);
+
+    const initialSupply = parseUnits("1000000000", 18);
+
+    const factory = new ContractFactory(abi, bytecode, deployer);
+
+    const token = await factory.deploy(initialSupply);
+    await token.waitForDeployment();
+
+    assert.equal(await token.name(), "Pax Silica");
+    console.log("PASS: Token name");
+
+    assert.equal(await token.symbol(), "PXS");
+    console.log("PASS: Token symbol");
+
+    assert.equal(await token.decimals(), 18n);
+    console.log("PASS: Decimal precision");
+
+    assert.equal(await token.totalSupply(), initialSupply);
+    console.log("PASS: Initial supply");
+
+    assert.equal(
+      await token.balanceOf(await deployer.getAddress()),
+      initialSupply
+    );
+    console.log("PASS: Deployer balance");
+
+    const transferAmount = parseUnits("1000", 18);
+
+    await (
+      await token.transfer(
+        await receiver.getAddress(),
+        transferAmount
+      )
+    ).wait();
+
+    assert.equal(
+      await token.balanceOf(await receiver.getAddress()),
+      transferAmount
+    );
+    console.log("PASS: Token transfer");
+
+    let rejected = false;
+
+    try {
+      await (
+        await token.connect(receiver).transfer(
+          await deployer.getAddress(),
+          parseUnits("2000", 18)
+        )
+      ).wait();
+    } catch {
+      rejected = true;
+    }
+
+    assert.equal(rejected, true);
+    console.log("PASS: Insufficient balance rejection");
+
+    console.log("\nALL 7 CONTRACT CHECKS PASSED");
+
+  } finally {
+    await server.disconnect();
+  }
+}
+
+main().catch(error => {
+  console.error("TEST FAILED:", error);
+  process.exitCode = 1;
+});
