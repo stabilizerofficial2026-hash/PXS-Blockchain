@@ -8,11 +8,12 @@ This record documents formal governance decisions. A blank field is not an appro
 
 ## 1. Governing authority
 
-- Governing body or authorized decision-maker: Project Owner (self-identified; formal adoption pending).
-- Authority or mandate: Project Owner self-declaration; no separate corporate, legal, or third-party mandate supplied or independently verified.
-- Decision meeting or reference: Project governance discussion; formal decision reference pending.
-- Date: 2026-12-19 (self-identification recorded; not an adoption date).
-- Evidence of authority: Project Owner's statement; independent verification not provided.
+- Governing body or authorized decision-maker: Project Owner (self-identified).
+- Authority or mandate: Governance authority and decision schedule adopted by the Project Owner; no separate corporate, legal, or third-party mandate supplied or independently verified.
+- Decision meeting or reference: Project Owner governance adoption decision, 2026-12-19; register update commit `3e3c8bc`.
+- Date: 2026-12-19.
+- Evidence of authority: Adopted governance schedule, commit `2dda1bb`; adoption recorded in the decision register, commit `3e3c8bc`.
+- Scope limitation: Governance framework only. This does not approve the budget, eligibility policy, applications, recipients, allocations, deployment, funding, or claims.
 
 ## 2. Budget approval
 
