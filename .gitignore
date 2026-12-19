@@ -9,3 +9,27 @@ node_modules/
 wallets/private/
 backups/private/
 artifacts/
+
+# Local deployment records
+deployments/
+
+# Audit outputs, local test data and generated verification files
+audit-*.json
+*-audit.json
+production-audit.json
+verification-input.json
+verification-constructor-args.txt
+data/test-merkle-output.json
+
+# Local backups and pre-patch snapshots
+*.backup
+*.pre-*
+*.before-*
+
+# Private production distribution data
+data/production/allocations.json
+data/production/recipient-intake.csv
+data/production/approved-recipient-audit.json
+data/production/merkle-output.json
+data/production/distribution-approval.json
+data/production/distribution-approval.json.tmp

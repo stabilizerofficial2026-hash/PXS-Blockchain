@@ -2,16 +2,22 @@ const fs = require("fs");
 const path = require("path");
 const solc = require("solc");
 
-const contractPath = path.join(__dirname, "../contracts/PXS.sol");
-const source = fs.readFileSync(contractPath, "utf8");
+const sourceFiles = [
+  "contracts/PXS.sol",
+  "contracts/PXSMerkleDistributor.sol"
+];
+
+const sources = {};
+
+for (const file of sourceFiles) {
+  sources[file] = {
+    content: fs.readFileSync(file, "utf8")
+  };
+}
 
 const input = {
   language: "Solidity",
-  sources: {
-    "contracts/PXS.sol": {
-      content: source
-    }
-  },
+  sources,
   settings: {
     evmVersion: "paris",
     optimizer: {
@@ -28,16 +34,13 @@ const input = {
 
 function findImports(importPath) {
   try {
-    const fullPath = path.join(
-      process.cwd(),
-      "node_modules",
-      importPath
-    );
-
     return {
-      contents: fs.readFileSync(fullPath, "utf8")
+      contents: fs.readFileSync(
+        path.join(process.cwd(), "node_modules", importPath),
+        "utf8"
+      )
     };
-  } catch (error) {
+  } catch {
     return { error: "Import not found: " + importPath };
   }
 }
@@ -51,33 +54,42 @@ if (output.errors) {
     console.log(error.formattedMessage);
   }
 
-  if (output.errors.some(e => e.severity === "error")) {
+  if (output.errors.some(error => error.severity === "error")) {
     process.exit(1);
   }
 }
 
-const contract = output.contracts?.["contracts/PXS.sol"]?.PXS;
-
-if (!contract) {
-  console.error("PXS contract not found.");
-  process.exit(1);
-}
+const contracts = [
+  ["contracts/PXS.sol", "PXS", "contracts_PXS_sol_PXS"],
+  [
+    "contracts/PXSMerkleDistributor.sol",
+    "PXSMerkleDistributor",
+    "contracts_PXSMerkleDistributor_sol_PXSMerkleDistributor"
+  ]
+];
 
 fs.mkdirSync("artifacts", { recursive: true });
 
-fs.writeFileSync(
-  "artifacts/contracts_PXS_sol_PXS.abi",
-  JSON.stringify(contract.abi, null, 2)
-);
+for (const [source, name, prefix] of contracts) {
+  const contract = output.contracts?.[source]?.[name];
 
-fs.writeFileSync(
-  "artifacts/contracts_PXS_sol_PXS.bin",
-  contract.evm.bytecode.object
-);
+  if (!contract || !contract.evm.bytecode.object) {
+    throw new Error("Missing compilation output: " + name);
+  }
 
-console.log("================================");
-console.log("PXS COMPILATION SUCCESSFUL");
+  fs.writeFileSync(
+    `artifacts/${prefix}.abi`,
+    JSON.stringify(contract.abi, null, 2)
+  );
+
+  fs.writeFileSync(
+    `artifacts/${prefix}.bin`,
+    contract.evm.bytecode.object
+  );
+
+  console.log("COMPILED:", name);
+}
+
+console.log("COMPILATION SUCCESSFUL");
 console.log("Solidity:", solc.version());
 console.log("EVM Target: Paris");
-console.log("ABI and BIN generated.");
-console.log("================================");

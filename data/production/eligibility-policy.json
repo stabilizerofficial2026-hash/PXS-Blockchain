@@ -1,0 +1,17 @@
+{
+  "program": "PXS Community Distribution",
+  "network": "ethereumSepolia",
+  "claimPeriodDays": 90,
+  "totalCap": "300",
+  "rules": [
+    "Every recipient must have a genuine, unique wallet address.",
+    "Every allocation must have a documented eligibility reason.",
+    "Every recipient must be independently verified before approval.",
+    "No duplicate wallet addresses.",
+    "No fabricated or self-assigned recipients.",
+    "Category allocations must not exceed their approved budgets.",
+    "The community reserve remains unallocated until separately approved.",
+    "All recipient allocations must be reviewed before Merkle generation."
+  ],
+  "status": "DRAFT - NOT APPROVED FOR DISTRIBUTION"
+}

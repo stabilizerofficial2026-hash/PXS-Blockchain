@@ -8,7 +8,14 @@
   },
   "scripts": {
     "test": "node test/PXS.test.js",
-    "compile": "node scripts/compile.js"
+    "compile": "node scripts/compile.js",
+    "deploy": "node scripts/deploy.js",
+    "test:merkle": "node test/PXSMerkleDistributor.test.js",
+    "deploy:merkle": "node scripts/deploy-merkle.js",
+    "validate:production": "node scripts/validate-production-allocations.js",
+    "prepare:approval": "node scripts/prepare-distribution-approval.js",
+    "sign:approval": "node scripts/sign-distribution-approval.js",
+    "test:approval": "node --test test/production-approval.test.js"
   },
   "keywords": [],
   "author": "",

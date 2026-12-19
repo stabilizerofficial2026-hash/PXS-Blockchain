@@ -1,0 +1,32 @@
+{
+  "network": "ethereumSepolia",
+  "chainId": 11155111,
+  "tokenSymbol": "PXS",
+  "totalCap": "300",
+  "decimals": 18,
+  "claimPeriodDays": 90,
+  "treasury": "0x826eA6F23ab396A9Edd8bD5Ab7a8981F779a516B",
+  "categories": [
+    {
+      "name": "Community rewards",
+      "budget": "120"
+    },
+    {
+      "name": "Early supporters",
+      "budget": "75"
+    },
+    {
+      "name": "Ecosystem contributors",
+      "budget": "60"
+    },
+    {
+      "name": "Partnerships and adoption",
+      "budget": "30"
+    },
+    {
+      "name": "Community reserve",
+      "budget": "15"
+    }
+  ],
+  "status": "PROPOSED - NOT APPROVED FOR FUNDING"
+}
