@@ -19,22 +19,23 @@ This document is a decision register, not an approval. No allocation, recipient,
 
 ## 1. Distribution budget
 
-**Status: PROPOSED — PENDING FORMAL APPROVAL**
+**Status: APPROVED — 2026-12-19**
 
-| Category | Proposed maximum |
+| Category | Approved maximum |
 |---|---:|
 | Community rewards | 120 PXS |
 | Early supporters | 75 PXS |
 | Ecosystem contributors | 60 PXS |
 | Partnerships and adoption | 30 PXS |
 | Community reserve | 15 PXS |
-| **Total proposed cap** | **300 PXS** |
+| **Total approved cap** | **300 PXS** |
 
-Decisions required:
-- Approve, revise, or reject the proposed total cap.
-- Approve, revise, or reject each category budget.
-- Confirm that the reserve remains unallocated unless separately approved.
-- Record the approving authority, decision date, and evidence.
+Decision: APPROVED unchanged by the Project Owner on 2026-12-19.
+The community reserve remains unallocated unless separately approved.
+Evidence: Explicit Project Owner approval in the ChatGPT conversation dated 2026-12-19.
+
+This approval covers the budget only. It does not approve eligibility,
+recipient selection, individual allocations, deployment, funding, or claims.
 
 ## 2. Eligibility policy
 

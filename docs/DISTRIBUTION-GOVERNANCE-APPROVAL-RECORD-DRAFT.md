@@ -17,22 +17,23 @@ This record documents formal governance decisions. A blank field is not an appro
 
 ## 2. Budget approval
 
-**Current status: PENDING**
+**Current status: APPROVED — 2026-12-19**
 
-- Proposed total cap: 300 PXS
+- Approved total cap: 300 PXS
 - Community rewards: 120 PXS
 - Early supporters: 75 PXS
 - Ecosystem contributors: 60 PXS
 - Partnerships and adoption: 30 PXS
-- Community reserve: 15 PXS
+- Community reserve: 15 PXS (unallocated unless separately approved)
 
-Decision: APPROVED / REJECTED / DEFERRED
+Decision: APPROVED unchanged.
+Approved budget or amendments: Proposed budget approved without amendment.
+Decision-maker: Project Owner (self-identified under the adopted governance framework).
+Decision date: 2026-12-19.
+Evidence or record reference: Explicit Project Owner approval in the ChatGPT conversation dated 2026-12-19.
+Conditions: Budget approval only. Eligibility, recipients, individual allocations,
+deployment, funding, and claims require separate decisions.
 
-Approved budget or amendments:
-Decision-maker:
-Decision date:
-Evidence or record reference:
-Conditions:
 
 ## 3. Eligibility policy approval
 
