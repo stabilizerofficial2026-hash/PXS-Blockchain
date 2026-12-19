@@ -137,7 +137,23 @@ The project must:
 - Approve wallet ownership verification methods.
 - Clarify that eligibility does not guarantee an allocation.
 
-## 9. Current status
+## 9. Outstanding decisions before opening
+
+The following decisions remain pending and must be formally recorded before applications open:
+
+1. Approve the final eligibility criteria and allocation plan.
+2. Set and publish the early-supporter qualifying period.
+3. Approve self-custody wallet signature verification, including nonce expiration and replay prevention.
+4. Approve an alternative verification procedure for contract and custodial wallets.
+5. Assign authorized application reviewers and define conflict-of-interest handling.
+6. Approve the privacy notice, evidence access restrictions, retention period, and deletion procedure.
+7. Establish the official application and appeal channels, including appeal deadlines.
+8. Approve and publish application opening and closing dates.
+9. Confirm the review, decision-recording, and independent final allocation-check procedures.
+
+No item above is approved merely by being listed here. Record each decision, decision-maker, date, evidence, and conditions in the governance approval record.
+
+## 10. Current status
 
 DRAFT — NOT OPEN FOR APPLICATIONS.
 
