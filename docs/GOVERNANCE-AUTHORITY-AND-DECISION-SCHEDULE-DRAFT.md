@@ -1,19 +1,19 @@
 # PXS Governance Authority and Decision Schedule
 
-**Status: DRAFT — NOT APPROVED**
-**Effective date: Pending formal adoption**
+**Status: ADOPTED — GOVERNANCE FRAMEWORK ONLY**
+**Effective date: 2026-12-19**
 
 ## 1. Purpose
 
 Define the governance roles, approval responsibilities, and decision sequence required for the proposed PXS distribution.
 
-This document does not appoint individuals, establish authority by itself, approve allocations, or authorize token transfers.
+Adoption records the Project Owner's governance decision. It does not independently verify legal or corporate authority, appoint individuals to unassigned roles, approve allocations, or authorize token transfers.
 
 ## 2. Governance roles
 
 | Role | Required responsibility | Assigned person |
 |---|---|---|
-| Project governance authority | Adopt policy and approve the overall distribution framework | Project Owner (self-identified; formal adoption pending) |
+| Project governance authority | Adopt policy and approve the overall distribution framework | Project Owner (self-identified; adoption recorded 2026-12-19) |
 | Budget approver | Approve or reject the total cap and category budgets | NOT ASSIGNED |
 | Eligibility policy approver | Approve eligibility criteria and qualifying periods | NOT ASSIGNED |
 | Application administrator | Manage the published application process | NOT ASSIGNED |
@@ -75,14 +75,14 @@ Until the required approvals are documented:
 
 ## 7. Adoption record
 
-Governance authority or governing body: Project Owner (self-identified; formal adoption pending).
-Evidence of authority: Project Owner self-declaration; independent verification not provided.
-Approval reference: PENDING
-Decision date: PENDING
-Approved version: PENDING
-Conditions: Formal adoption requires an explicit decision. Independent review roles must remain separate.
+Governance authority or governing body: Project Owner (self-identified).
+Evidence of authority: Project Owner's explicit adoption decision; separate legal or corporate authority has not been independently verified.
+Approval reference: Project Owner adoption decision recorded 2026-12-19.
+Decision date: 2026-12-19.
+Approved version: 1.2.
+Conditions: Adoption covers the governance authority and decision schedule only. Budget, eligibility, applications, recipient allocations, deployment, funding, and claims require separate decisions. Unassigned roles remain unassigned.
 
-**Adoption status: PENDING — THIS DOCUMENT REMAINS A DRAFT.**
+**Adoption status: ADOPTED — GOVERNANCE FRAMEWORK ONLY.**
 
 ## 8. Change history
 
@@ -90,5 +90,6 @@ Conditions: Formal adoption requires an explicit decision. Independent review ro
 |---|---|---|
 | 1.0 | 2026-12-19 | Initial governance authority and decision schedule |
 | 1.1 | 2026-12-19 | Recorded Project Owner self-identification; no formal adoption implied |
+| 1.2 | 2026-12-19 | Project Owner adopted governance authority and decision schedule; distribution approvals remain pending |
 
-**Overall status: GOVERNANCE STRUCTURE PENDING FORMAL ADOPTION — DISTRIBUTION NOT AUTHORIZED.**
+**Overall status: GOVERNANCE FRAMEWORK ADOPTED — DISTRIBUTION NOT AUTHORIZED.**
