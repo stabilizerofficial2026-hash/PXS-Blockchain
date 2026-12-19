@@ -8,11 +8,11 @@ This record documents formal governance decisions. A blank field is not an appro
 
 ## 1. Governing authority
 
-- Governing body or authorized decision-maker:
-- Authority or mandate:
-- Decision meeting or reference:
-- Date:
-- Evidence of authority:
+- Governing body or authorized decision-maker: Project Owner (self-identified; formal adoption pending).
+- Authority or mandate: Project Owner self-declaration; no separate corporate, legal, or third-party mandate supplied or independently verified.
+- Decision meeting or reference: Project governance discussion; formal decision reference pending.
+- Date: 2026-12-19 (self-identification recorded; not an adoption date).
+- Evidence of authority: Project Owner's statement; independent verification not provided.
 
 ## 2. Budget approval
 
@@ -121,6 +121,7 @@ Claim activation authorization: NOT GRANTED
 | Version | Date | Change | Author or reviewer |
 |---|---|---|---|
 | 1.0 | 2026-12-19 | Initial draft | Project documentation |
+| 1.1 | 2026-12-19 | Recorded Project Owner self-identification; no distribution approval implied | Project documentation |
 
 ## 9. Current declaration
 

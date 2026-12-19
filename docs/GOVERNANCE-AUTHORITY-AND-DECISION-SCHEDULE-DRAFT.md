@@ -13,7 +13,7 @@ This document does not appoint individuals, establish authority by itself, appro
 
 | Role | Required responsibility | Assigned person |
 |---|---|---|
-| Project governance authority | Adopt policy and approve the overall distribution framework | NOT ASSIGNED |
+| Project governance authority | Adopt policy and approve the overall distribution framework | Project Owner (self-identified; formal adoption pending) |
 | Budget approver | Approve or reject the total cap and category budgets | NOT ASSIGNED |
 | Eligibility policy approver | Approve eligibility criteria and qualifying periods | NOT ASSIGNED |
 | Application administrator | Manage the published application process | NOT ASSIGNED |
@@ -22,6 +22,8 @@ This document does not appoint individuals, establish authority by itself, appro
 | Privacy and appeals officer | Oversee applicant data handling and appeals | NOT ASSIGNED |
 | Independent allocation reviewer | Review final allocations and Merkle data independently | NOT ASSIGNED |
 | Distribution authorizer | Give explicit authorization for production distribution | NOT ASSIGNED |
+
+The Project Owner has identified themselves as the project's internal governance authority. This is a self-declaration; no separate corporate, legal, or third-party mandate has been supplied or independently verified. Formal adoption remains pending.
 
 One person must not approve their own work where independent review is required. Conflicts of interest must be disclosed and managed.
 
@@ -73,12 +75,12 @@ Until the required approvals are documented:
 
 ## 7. Adoption record
 
-Governance authority or governing body:
-Evidence of authority:
-Approval reference:
-Decision date:
-Approved version:
-Conditions:
+Governance authority or governing body: Project Owner (self-identified; formal adoption pending).
+Evidence of authority: Project Owner self-declaration; independent verification not provided.
+Approval reference: PENDING
+Decision date: PENDING
+Approved version: PENDING
+Conditions: Formal adoption requires an explicit decision. Independent review roles must remain separate.
 
 **Adoption status: PENDING — THIS DOCUMENT REMAINS A DRAFT.**
 
@@ -87,5 +89,6 @@ Conditions:
 | Version | Date | Change |
 |---|---|---|
 | 1.0 | 2026-12-19 | Initial governance authority and decision schedule |
+| 1.1 | 2026-12-19 | Recorded Project Owner self-identification; no formal adoption implied |
 
 **Overall status: GOVERNANCE STRUCTURE PENDING FORMAL ADOPTION — DISTRIBUTION NOT AUTHORIZED.**
