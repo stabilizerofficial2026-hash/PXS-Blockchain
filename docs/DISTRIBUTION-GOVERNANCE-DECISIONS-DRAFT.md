@@ -1,0 +1,107 @@
+# PXS Distribution Governance Decision Register
+
+**Status: DRAFT — NOT APPROVED**
+**Network: Ethereum Sepolia**
+**Purpose: Record decisions required before opening recipient applications or distributing PXS.**
+
+This document is a decision register, not an approval. No allocation, recipient, Merkle root, deployment, funding, or claim is authorized by creating or committing this document.
+
+## 1. Distribution budget
+
+**Status: PROPOSED — PENDING FORMAL APPROVAL**
+
+| Category | Proposed maximum |
+|---|---:|
+| Community rewards | 120 PXS |
+| Early supporters | 75 PXS |
+| Ecosystem contributors | 60 PXS |
+| Partnerships and adoption | 30 PXS |
+| Community reserve | 15 PXS |
+| **Total proposed cap** | **300 PXS** |
+
+Decisions required:
+- Approve, revise, or reject the proposed total cap.
+- Approve, revise, or reject each category budget.
+- Confirm that the reserve remains unallocated unless separately approved.
+- Record the approving authority, decision date, and evidence.
+
+## 2. Eligibility policy
+
+**Status: DRAFT — PENDING APPROVAL**
+
+Decisions required:
+- Approve the eligibility criteria for each category.
+- Define the qualifying period for early supporters.
+- Define acceptable evidence for each category.
+- Approve duplicate-application and conflict-of-interest rules.
+- Approve reviewer responsibilities and decision records.
+
+## 3. Application process
+
+**Status: NOT OPEN**
+
+Decisions required:
+- Select and publish the official application channel.
+- Set application opening and closing dates.
+- Identify authorized reviewers by role.
+- Approve applicant instructions and required information.
+- Approve the process for incomplete or disputed applications.
+
+## 4. Wallet ownership verification
+
+**Status: DRAFT — PENDING APPROVAL**
+
+Decisions required:
+- Approve the self-custody wallet signature verification procedure.
+- Define an alternative process for contract or custodial wallets.
+- Establish nonce, expiration, and replay-prevention controls.
+- Confirm that applicants are never asked for private keys, seed phrases, passwords, or funds.
+
+## 5. Privacy and appeals
+
+**Status: PENDING**
+
+Decisions required:
+- Approve the privacy notice and data collection limits.
+- Define who can access applicant evidence.
+- Define data retention and deletion procedures.
+- Publish an appeal channel and deadline.
+- Define who reviews appeals and how decisions are recorded.
+
+## 6. Final distribution authorization
+
+**Status: NOT AUTHORIZED**
+
+Before production distribution:
+- Approve the final eligibility policy and allocation plan.
+- Complete recipient verification using genuine applicant evidence.
+- Independently review recipient allocations and Merkle proofs.
+- Obtain the required separate distribution approval.
+- Authorize deployment and funding separately.
+- Record deployment, verification, funding, and claim details.
+
+No action in this section is authorized by this draft.
+
+## 7. Decision record
+
+For every governance decision, record:
+- Decision reference.
+- Subject and exact decision.
+- Approved, rejected, or deferred status.
+- Authorized decision-maker or governing body.
+- Decision date.
+- Supporting evidence or meeting record.
+- Any conditions or review date.
+
+Do not record private keys, seed phrases, passwords, or other secrets.
+
+## 8. Current project position
+
+- No genuine production recipients have been submitted.
+- Recipient collection has not started.
+- Proposed budgets are not approved.
+- Eligibility and application documents remain drafts.
+- No production Merkle root is authorized.
+- No distributor deployment or funding is authorized.
+
+**Overall status: GOVERNANCE DECISIONS PENDING — DISTRIBUTION NOT AUTHORIZED.**
