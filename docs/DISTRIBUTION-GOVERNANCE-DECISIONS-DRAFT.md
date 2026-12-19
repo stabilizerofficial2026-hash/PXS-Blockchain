@@ -39,14 +39,29 @@ recipient selection, individual allocations, deployment, funding, or claims.
 
 ## 2. Eligibility policy
 
-**Status: DRAFT — PENDING APPROVAL**
+**Status: APPROVED IN PRINCIPLE — FINAL QUALIFYING PERIOD PENDING VERIFICATION**
 
-Decisions required:
-- Approve the eligibility criteria for each category.
-- Define the qualifying period for early supporters.
-- Define acceptable evidence for each category.
-- Approve duplicate-application and conflict-of-interest rules.
-- Approve reviewer responsibilities and decision records.
+Decision: Project Owner approved the eligibility framework on 2026-12-19.
+
+Approved policy basis:
+- Community rewards: genuine participation, constructive support, useful feedback, and documented contributions.
+- Early supporters: verifiable involvement during the officially defined early-support period.
+- Ecosystem contributors: accepted technical work, testing, reproducible bug reports, documentation, creative work, and useful ecosystem resources.
+- Partnerships and adoption: verified organizations or partners with documented collaboration or completed adoption activities.
+- No purchase or holding of PXS is required.
+- Never request private keys, seed phrases, or wallet passwords.
+- Verify evidence and wallet ownership; check duplicate applications and reviewer conflicts.
+- Apply consistent criteria within each category.
+- No guaranteed individual allocation; individual amounts require separate approval.
+- Do not exceed the approved category budgets or 300 PXS cap.
+
+Remaining before final policy approval:
+- Verify the publicly documented PXS launch date.
+- Confirm the proposed cutoff date of 2026-12-19.
+- Record the final early-supporter qualifying period.
+- Complete reviewer, privacy, and appeals decisions.
+
+This approval is limited to the eligibility framework. It does not approve recipients, individual allocations, or distribution.
 
 ## 3. Application process
 

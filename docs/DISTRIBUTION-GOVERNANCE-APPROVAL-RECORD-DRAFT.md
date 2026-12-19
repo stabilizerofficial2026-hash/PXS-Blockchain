@@ -37,18 +37,20 @@ deployment, funding, and claims require separate decisions.
 
 ## 3. Eligibility policy approval
 
-**Current status: PENDING**
+**Current status: APPROVED IN PRINCIPLE — FINAL QUALIFYING PERIOD PENDING VERIFICATION**
 
-Decision: APPROVED / REJECTED / DEFERRED
+Approved policy basis: Four eligibility categories and shared fairness, evidence, verification, and security requirements.
 
-Approved policy version:
-Early-supporter qualifying period:
-Required evidence:
-Duplicate and conflict-of-interest rules:
-Decision-maker:
-Decision date:
-Evidence or record reference:
-Conditions:
+Early-supporter qualifying period: Publicly verifiable PXS launch date through proposed cutoff 2026-12-19. Both dates must be verified before final policy approval.
+
+Required evidence: Verifiable evidence relevant to the applicant's category.
+Duplicate and conflict-of-interest rules: Duplicate applications must be checked; reviewer conflicts must be disclosed and managed.
+
+Decision: APPROVED IN PRINCIPLE.
+Decision-maker: Project Owner (self-identified under the adopted governance framework).
+Decision date: 2026-12-19.
+Evidence or record reference: Explicit Project Owner approval in the ChatGPT conversation dated 2026-12-19.
+Conditions: Final qualifying dates and remaining reviewer, privacy, and appeals requirements must be resolved. No recipient or individual allocation is approved.
 
 ## 4. Application process approval
 

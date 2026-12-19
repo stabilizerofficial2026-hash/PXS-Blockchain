@@ -1,7 +1,7 @@
 # PXS Community Distribution
 # Eligibility Criteria — Draft
 
-Status: DRAFT — NOT APPROVED FOR DISTRIBUTION
+Status: APPROVED IN PRINCIPLE — FINAL QUALIFYING PERIOD PENDING VERIFICATION
 
 ## 1. Purpose
 
@@ -45,6 +45,9 @@ Potentially eligible:
 - Early feedback, testing, community assistance or other genuine contributions.
 
 The project must publish the qualifying period before accepting applications.
+
+**Qualifying dates remain pending verification.** The proposed period begins on the publicly verifiable PXS launch date and ends on 2026-12-19, subject to confirmation. This framework approval does not finalize those dates.
+
 
 Claims without supporting evidence must not be approved.
 
