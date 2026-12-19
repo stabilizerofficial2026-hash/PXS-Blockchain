@@ -1,10 +1,21 @@
 # PXS Distribution Governance Decision Register
 
-**Status: DRAFT — NOT APPROVED**
+**Status: IN PROGRESS — GOVERNANCE FRAMEWORK ADOPTED; DISTRIBUTION DECISIONS PENDING**
 **Network: Ethereum Sepolia**
 **Purpose: Record decisions required before opening recipient applications or distributing PXS.**
 
 This document is a decision register, not an approval. No allocation, recipient, Merkle root, deployment, funding, or claim is authorized by creating or committing this document.
+
+## 0. Governance authority and decision schedule
+
+**Status: ADOPTED — GOVERNANCE FRAMEWORK ONLY**
+
+- Decision: The Project Owner adopted the governance authority and decision schedule.
+- Decision date: 2026-12-19.
+- Evidence: Commit `2dda1bb` — "Adopt PXS governance authority and decision schedule".
+- Scope: Governance authority and decision schedule only.
+- This adoption does not approve the proposed budget, eligibility policy, application process, recipient allocations, deployment, funding, or claims.
+- Roles not yet assigned remain unassigned.
 
 ## 1. Distribution budget
 
