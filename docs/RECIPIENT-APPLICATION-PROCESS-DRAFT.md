@@ -49,11 +49,11 @@ Require evidence of collaboration and confirmation by an authorized PXS project 
 
 ## 4. Wallet ownership verification
 
-Wallet ownership must be checked before an applicant is marked verified.
+Wallet ownership must be checked separately from address-format validation before an applicant is marked verified. Passing the production validator's address check does not prove wallet control.
 
 For a self-custody wallet, use an off-chain message signature with a unique, single-use application nonce.
 
-The message must clearly state that it is only proof of wallet control, not a transaction, token transfer, token approval, or contract interaction.
+The exact message must identify the PXS application purpose, submitted wallet address, application reference, unique nonce, and expiration. It must clearly state that it is only proof of wallet control, not a transaction, token transfer, token approval, or contract interaction.
 
 A reviewer should:
 
@@ -65,7 +65,7 @@ A reviewer should:
 
 Never ask applicants to disclose wallet secrets, send funds, or approve token allowances.
 
-Custodial wallets require a separately approved alternative verification method.
+Contract wallets and custodial wallets may not support the same signature process. They require a separately approved verification method before applications open; an unsupported signature must not automatically be treated as an eligibility failure.
 
 ## 5. Reviewer workflow
 
@@ -78,8 +78,9 @@ For each application:
 5. Verify wallet control using the approved method.
 6. Check reviewer conflicts of interest.
 7. Record the decision and factual reason.
-8. Propose an allocation amount for separate approval.
-9. Provide an appeal process.
+8. Ensure the production CSV eligibility reason is at least 20 characters and is not a placeholder.
+9. Propose an allocation amount for separate approval.
+10. Inform the applicant of the appeal process and applicable deadline.
 
 Recommended review statuses:
 
@@ -102,6 +103,8 @@ Eligibility does not guarantee an allocation.
 - Maintain a restricted audit record linking approved CSV rows to application IDs, evidence references, verification results, reviewers, and approval dates.
 - Keep private applicant information out of public Git commits.
 - Have a second authorized reviewer check the final recipient list and category totals before Merkle generation.
+
+The validator requires verified=yes, a valid wallet address, no duplicate wallet, a positive amount, a recognized category, a non-placeholder eligibility reason of at least 20 characters, and amounts within configured category and total limits. These automated checks do not replace evidence review or wallet ownership verification.
 
 The production CSV must retain these exact fields:
 
@@ -126,7 +129,7 @@ Collect only necessary information. Do not publish private applicant details wit
 
 The project must:
 
-- Approve and publish the eligibility criteria.
+- Approve and publish the eligibility criteria and allocation plan.
 - Set and publish early-supporter qualifying dates.
 - Approve application opening and closing dates.
 - Establish the official application channel and reviewers.

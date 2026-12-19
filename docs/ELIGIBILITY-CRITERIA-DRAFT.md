@@ -10,16 +10,16 @@ criteria for the proposed PXS community distribution.
 
 No applicant is guaranteed an allocation.
 
-## 2. Allocation budgets
+## 2. Proposed allocation budgets — NOT APPROVED FOR FUNDING
 
-| Category | Maximum |
+| Category | Proposed maximum |
 |---|---:|
 | Community rewards | 120 PXS |
 | Early supporters | 75 PXS |
 | Ecosystem contributors | 60 PXS |
 | Partnerships and adoption | 30 PXS |
 | Community reserve | 15 PXS |
-| TOTAL | 300 PXS |
+| TOTAL PROPOSED CAP | 300 PXS |
 
 The community reserve remains unallocated unless separately approved.
 
@@ -76,7 +76,7 @@ representative. Unfulfilled promises alone do not qualify.
 Every applicant must:
 1. Provide a valid public wallet address.
 2. Identify the category being applied for.
-3. Provide a factual eligibility explanation.
+3. Provide a factual eligibility explanation of at least 20 characters that is not a placeholder.
 4. Supply appropriate supporting evidence.
 5. Complete wallet ownership verification using a safe method.
 6. Pass duplicate and eligibility checks.
